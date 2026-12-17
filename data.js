@@ -1,6 +1,6 @@
 window.__SITE_DATA__ = {
-  "updated_at": "2026-12-17 02:34:13",
-  "updated_at_iso": "2026-12-17T02:34:13.022938+08:00",
+  "updated_at": "2026-12-17 22:47:17",
+  "updated_at_iso": "2026-12-17T22:47:17.115163+08:00",
   "timezone": "Asia/Shanghai",
   "status": "degraded",
   "source": "akshare",
@@ -9,104 +9,104 @@ window.__SITE_DATA__ = {
   "news": [],
   "sectors": [
     {
-      "name": "能源金属",
-      "change_pct": 1.61,
-      "up": true,
-      "leader": "永杉锂业"
-    },
-    {
-      "name": "自动化设备",
-      "change_pct": 1.44,
-      "up": true,
-      "leader": "鼎智科技"
-    },
-    {
-      "name": "元件",
-      "change_pct": 1.23,
-      "up": true,
-      "leader": "超声电子"
-    },
-    {
       "name": "消费电子",
-      "change_pct": 1.13,
+      "change_pct": 2.46,
       "up": true,
-      "leader": "豪声电子"
+      "leader": "慧为智能"
     },
     {
       "name": "通信设备",
-      "change_pct": 1.09,
+      "change_pct": 1.76,
       "up": true,
-      "leader": "兆龙互连"
-    },
-    {
-      "name": "电机",
-      "change_pct": 0.85,
-      "up": true,
-      "leader": "鸣志电器"
-    },
-    {
-      "name": "其他电子",
-      "change_pct": 0.66,
-      "up": true,
-      "leader": "国力电子"
-    },
-    {
-      "name": "计算机设备",
-      "change_pct": 0.66,
-      "up": true,
-      "leader": "维宏股份"
-    },
-    {
-      "name": "煤炭开采加工",
-      "change_pct": 0.61,
-      "up": true,
-      "leader": "晋控煤业"
-    },
-    {
-      "name": "电子化学品",
-      "change_pct": 0.48,
-      "up": true,
-      "leader": "中石科技"
-    },
-    {
-      "name": "电池",
-      "change_pct": 0.46,
-      "up": true,
-      "leader": "珠海冠宇"
-    },
-    {
-      "name": "半导体",
-      "change_pct": 0.44,
-      "up": true,
-      "leader": "源杰科技"
+      "leader": "广和通"
     },
     {
       "name": "软件开发",
-      "change_pct": 0.32,
+      "change_pct": 1.56,
       "up": true,
       "leader": "思特奇"
     },
     {
-      "name": "小金属",
-      "change_pct": 0.25,
+      "name": "贵金属",
+      "change_pct": 1.48,
       "up": true,
-      "leader": "宝武镁业"
+      "leader": "招金黄金"
+    },
+    {
+      "name": "计算机设备",
+      "change_pct": 1.43,
+      "up": true,
+      "leader": "电科网安"
+    },
+    {
+      "name": "医疗服务",
+      "change_pct": 1.42,
+      "up": true,
+      "leader": "诺禾致源"
+    },
+    {
+      "name": "金属新材料",
+      "change_pct": 1.38,
+      "up": true,
+      "leader": "正海磁材"
+    },
+    {
+      "name": "电机",
+      "change_pct": 1.22,
+      "up": true,
+      "leader": "鸣志电器"
+    },
+    {
+      "name": "通信服务",
+      "change_pct": 1.1,
+      "up": true,
+      "leader": "线上线下"
+    },
+    {
+      "name": "军工电子",
+      "change_pct": 1.07,
+      "up": true,
+      "leader": "天奥电子"
+    },
+    {
+      "name": "元件",
+      "change_pct": 1.02,
+      "up": true,
+      "leader": "科翔股份"
+    },
+    {
+      "name": "通用设备",
+      "change_pct": 0.98,
+      "up": true,
+      "leader": "同星科技"
+    },
+    {
+      "name": "黑色家电",
+      "change_pct": 0.97,
+      "up": true,
+      "leader": "创维数字"
     },
     {
       "name": "汽车零部件",
-      "change_pct": -0.05,
-      "up": false,
-      "leader": "金钟股份"
+      "change_pct": 0.81,
+      "up": true,
+      "leader": "博实结"
+    },
+    {
+      "name": "医疗器械",
+      "change_pct": 0.72,
+      "up": true,
+      "leader": "超研股份"
     }
   ],
   "sector_summary": {
     "total": 90,
-    "up_count": 14,
-    "down_count": 76,
-    "top_name": "能源金属",
-    "top_pct": 1.61,
-    "bottom_name": "旅游及酒店",
-    "bottom_pct": -4.29
+    "up_count": 50,
+    "down_count": 40,
+    "top_name": "消费电子",
+    "top_pct": 2.46,
+    "bottom_name": "光伏设备",
+    "bottom_pct": -1.3
   },
   "breadth": {},
   "movers": {
@@ -118,183 +118,183 @@ window.__SITE_DATA__ = {
     {
       "market": "港股",
       "name": "恒生指数",
-      "price": 21956.81,
-      "change_pct": -1.68,
+      "price": 21872.67,
+      "change_pct": -2.06,
       "up": false
     },
     {
       "market": "美股",
       "name": "纳斯达克",
-      "price": 23293.17,
-      "change_pct": 0.81,
+      "price": 24076.06,
+      "change_pct": 2.68,
       "up": true
     },
     {
       "market": "美股",
       "name": "标普500",
-      "price": 6939.58,
-      "change_pct": 0.67,
+      "price": 7111.33,
+      "change_pct": 1.97,
       "up": true
     },
     {
       "market": "美股",
       "name": "道琼斯",
-      "price": 47844.47,
-      "change_pct": 0.27,
+      "price": 48416.06,
+      "change_pct": 1.04,
       "up": true
     },
     {
       "market": "日股",
       "name": "日经225",
-      "price": 58033.11,
-      "change_pct": -0.28,
-      "up": false
+      "price": 59765.96,
+      "change_pct": 2.99,
+      "up": true
     }
   ],
   "funds": [
     {
-      "name": "浦银数字经济混合A",
-      "code": "025421",
-      "change_pct": 4.48,
+      "name": "中航远见领航混合发起A",
+      "code": "021491",
+      "change_pct": 5.38,
       "up": true,
-      "nav": 1.1783
+      "nav": 1.4505
     },
     {
-      "name": "浦银数字经济混合C",
-      "code": "025422",
-      "change_pct": 4.48,
+      "name": "中航远见领航混合发起C",
+      "code": "021492",
+      "change_pct": 5.37,
       "up": true,
-      "nav": 1.1712
+      "nav": 1.4299
     },
     {
-      "name": "信澳新财富混合C",
-      "code": "024238",
-      "change_pct": 4.47,
+      "name": "东财慧心优选A",
+      "code": "019113",
+      "change_pct": 5.24,
       "up": true,
-      "nav": 0.6172
+      "nav": 0.8552
     },
     {
-      "name": "信澳新财富混合A",
-      "code": "003655",
-      "change_pct": 4.46,
+      "name": "东财慧心优选C",
+      "code": "019114",
+      "change_pct": 5.23,
       "up": true,
-      "nav": 0.6182
+      "nav": 0.8388
     },
     {
-      "name": "信澳业绩驱动混合A",
-      "code": "016370",
-      "change_pct": 4.42,
+      "name": "建信新兴市场混合(QDII)C",
+      "code": "018147",
+      "change_pct": 5.14,
       "up": true,
-      "nav": 1.694
+      "nav": 1.698
     },
     {
-      "name": "信澳业绩驱动混合C",
-      "code": "016371",
-      "change_pct": 4.42,
+      "name": "建信新兴市场混合(QDII)A",
+      "code": "539002",
+      "change_pct": 5.11,
       "up": true,
-      "nav": 1.6505
+      "nav": 1.728
     },
     {
-      "name": "中欧科创主题混合(LOF)A",
-      "code": "501081",
-      "change_pct": 4.35,
+      "name": "创金合信全球芯片产业股票发起(QDII)A",
+      "code": "017653",
+      "change_pct": 4.91,
       "up": true,
-      "nav": 1.7301
+      "nav": 1.6921
     },
     {
-      "name": "中欧科创主题混合(LOF)C",
-      "code": "017290",
-      "change_pct": 4.35,
+      "name": "创金合信全球芯片产业股票发起(QDII)C",
+      "code": "017654",
+      "change_pct": 4.9,
       "up": true,
-      "nav": 1.693
+      "nav": 1.6624
     },
     {
-      "name": "西部利得创新驱动鑫选混合发起A",
-      "code": "026475",
-      "change_pct": 4.22,
+      "name": "国联医疗健康混合A",
+      "code": "006240",
+      "change_pct": 4.26,
       "up": true,
-      "nav": 0.8152
+      "nav": 0.9226
     },
     {
-      "name": "西部利得创新驱动鑫选混合发起C",
-      "code": "026476",
-      "change_pct": 4.21,
+      "name": "国联医疗健康混合C",
+      "code": "006241",
+      "change_pct": 4.25,
       "up": true,
-      "nav": 0.8124
+      "nav": 0.8999
     }
   ],
   "turnover": {},
   "commodities": [
     {
       "name": "原油",
-      "price": 538.8,
-      "change_pct": -1.23,
-      "up": false
+      "price": 579.3,
+      "change_pct": 7.52,
+      "up": true
     },
     {
       "name": "黄金",
-      "price": 796.96,
-      "change_pct": -0.21,
-      "up": false
+      "price": 797.5,
+      "change_pct": 0.07,
+      "up": true
     },
     {
       "name": "白银",
-      "price": 10130.0,
-      "change_pct": 0.06,
+      "price": 10348.0,
+      "change_pct": 2.15,
       "up": true
     },
     {
       "name": "沪铜",
-      "price": 91500.0,
-      "change_pct": 1.67,
+      "price": 93100.0,
+      "change_pct": 1.75,
       "up": true
     },
     {
       "name": "螺纹钢",
-      "price": 2961.0,
-      "change_pct": 0.41,
+      "price": 2967.0,
+      "change_pct": 0.2,
       "up": true
     },
     {
       "name": "铁矿石",
-      "price": 624.0,
-      "change_pct": 0.24,
+      "price": 627.0,
+      "change_pct": 0.48,
       "up": true
     },
     {
       "name": "豆粕",
-      "price": 2852.0,
-      "change_pct": 0.28,
+      "price": 2858.0,
+      "change_pct": 0.21,
       "up": true
     },
     {
       "name": "PTA",
-      "price": 5702.0,
-      "change_pct": 0.49,
+      "price": 6014.0,
+      "change_pct": 5.47,
       "up": true
     },
     {
       "name": "沪铝",
-      "price": 18915.0,
-      "change_pct": -0.47,
-      "up": false
+      "price": 19235.0,
+      "change_pct": 1.69,
+      "up": true
     },
     {
       "name": "沪锌",
-      "price": 23090.0,
-      "change_pct": -0.15,
-      "up": false
+      "price": 23665.0,
+      "change_pct": 2.49,
+      "up": true
     },
     {
       "name": "橡胶",
-      "price": 20175.0,
-      "change_pct": -0.25,
-      "up": false
+      "price": 20225.0,
+      "change_pct": 0.25,
+      "up": true
     },
     {
       "name": "棕榈油",
-      "price": 9058.0,
-      "change_pct": 1.86,
+      "price": 9193.0,
+      "change_pct": 1.49,
       "up": true
     }
   ],
@@ -346,22 +346,31 @@ window.__SITE_DATA__ = {
         "reason": "上榜8次"
       },
       {
-        "name": "冰山冷热",
-        "code": "000530",
-        "price": 12.37,
-        "change_pct": -9.97,
+        "name": "*ST亿晶",
+        "code": "600537",
+        "price": 0.59,
+        "change_pct": -9.23,
         "up": false,
-        "net_buy": 54983.9,
-        "reason": "上榜22次"
+        "net_buy": 58856.8,
+        "reason": "上榜13次"
       },
       {
         "name": "常山北明",
         "code": "000158",
-        "price": 20.39,
-        "change_pct": -10.02,
+        "price": 18.4,
+        "change_pct": -9.76,
         "up": false,
-        "net_buy": 49170.0,
-        "reason": "上榜7次"
+        "net_buy": 54052.1,
+        "reason": "上榜8次"
+      },
+      {
+        "name": "电科网安",
+        "code": "002268",
+        "price": 26.02,
+        "change_pct": 10.02,
+        "up": true,
+        "net_buy": 51801.5,
+        "reason": "上榜6次"
       },
       {
         "name": "兆威机电",
@@ -373,12 +382,30 @@ window.__SITE_DATA__ = {
         "reason": "上榜3次"
       },
       {
+        "name": "二六三",
+        "code": "002467",
+        "price": 7.45,
+        "change_pct": 10.04,
+        "up": true,
+        "net_buy": 40051.5,
+        "reason": "上榜6次"
+      },
+      {
         "name": "天娱数科",
         "code": "002354",
         "price": 7.14,
         "change_pct": 10.02,
         "up": true,
         "net_buy": 39779.4,
+        "reason": "上榜1次"
+      },
+      {
+        "name": "广和通",
+        "code": "300638",
+        "price": 21.25,
+        "change_pct": 19.99,
+        "up": true,
+        "net_buy": 39706.0,
         "reason": "上榜1次"
       },
       {
@@ -391,15 +418,6 @@ window.__SITE_DATA__ = {
         "reason": "上榜8次"
       },
       {
-        "name": "猎奇智能",
-        "code": "301661",
-        "price": 556.0,
-        "change_pct": 11.42,
-        "up": true,
-        "net_buy": 38496.3,
-        "reason": "上榜3次"
-      },
-      {
         "name": "领先股份",
         "code": "603991",
         "price": 136.0,
@@ -409,13 +427,13 @@ window.__SITE_DATA__ = {
         "reason": "上榜2次"
       },
       {
-        "name": "二六三",
-        "code": "002467",
-        "price": 6.77,
-        "change_pct": 10.08,
-        "up": true,
-        "net_buy": 36524.2,
-        "reason": "上榜5次"
+        "name": "猎奇智能",
+        "code": "301661",
+        "price": 543.99,
+        "change_pct": -2.16,
+        "up": false,
+        "net_buy": 35357.5,
+        "reason": "上榜4次"
       },
       {
         "name": "光迅科技",
@@ -427,13 +445,13 @@ window.__SITE_DATA__ = {
         "reason": "上榜4次"
       },
       {
-        "name": "荣联科技",
-        "code": "002642",
-        "price": 11.2,
-        "change_pct": -9.97,
+        "name": "冰山冷热",
+        "code": "000530",
+        "price": 10.2,
+        "change_pct": -8.36,
         "up": false,
-        "net_buy": 33192.1,
-        "reason": "上榜15次"
+        "net_buy": 33758.2,
+        "reason": "上榜24次"
       },
       {
         "name": "巨轮智能",
@@ -445,13 +463,13 @@ window.__SITE_DATA__ = {
         "reason": "上榜1次"
       },
       {
-        "name": "浙大网新",
-        "code": "600797",
-        "price": 9.26,
-        "change_pct": 1.31,
-        "up": true,
-        "net_buy": 27573.2,
-        "reason": "上榜3次"
+        "name": "荣联科技",
+        "code": "002642",
+        "price": 10.08,
+        "change_pct": -10.0,
+        "up": false,
+        "net_buy": 26187.4,
+        "reason": "上榜16次"
       },
       {
         "name": "红太阳",
@@ -461,24 +479,6 @@ window.__SITE_DATA__ = {
         "up": false,
         "net_buy": 23193.4,
         "reason": "上榜5次"
-      },
-      {
-        "name": "大唐电信",
-        "code": "600198",
-        "price": 7.25,
-        "change_pct": -10.05,
-        "up": false,
-        "net_buy": 21696.4,
-        "reason": "上榜5次"
-      },
-      {
-        "name": "神州信息",
-        "code": "000555",
-        "price": 13.95,
-        "change_pct": -7.0,
-        "up": false,
-        "net_buy": 21355.6,
-        "reason": "上榜6次"
       }
     ],
     "total": 20,
@@ -499,260 +499,260 @@ window.__SITE_DATA__ = {
     "spread_10y_2y": null
   },
   "csi300_val": {
-    "pe": 12.71,
+    "pe": 12.69,
     "pb": 1.34,
-    "pe_percentile": 53.3,
+    "pe_percentile": 52.9,
     "pb_percentile": 16.1,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   "convertible_bonds": {
     "list": [
       {
         "name": "美锦转债",
-        "price": 87.84,
-        "premium_rt": 6.95,
-        "change_pct": -1.13,
+        "price": 87.0,
+        "premium_rt": 7.81,
+        "change_pct": -0.96,
         "up": false,
-        "double_low": 94.79
-      },
-      {
-        "name": "智领转债",
-        "price": 100.0,
-        "premium_rt": -0.24,
-        "change_pct": 0.0,
-        "up": true,
-        "double_low": 99.76
+        "double_low": 94.81
       },
       {
         "name": "广酒转债",
         "price": 100.0,
-        "premium_rt": 0.2,
+        "premium_rt": 1.59,
         "change_pct": 0.0,
         "up": true,
-        "double_low": 100.2
+        "double_low": 101.59
+      },
+      {
+        "name": "智领转债",
+        "price": 100.0,
+        "premium_rt": 6.59,
+        "change_pct": 0.0,
+        "up": true,
+        "double_low": 106.59
       },
       {
         "name": "温氏转债",
-        "price": 109.19,
-        "premium_rt": 3.28,
-        "change_pct": -0.83,
-        "up": false,
-        "double_low": 112.47
+        "price": 109.35,
+        "premium_rt": 3.68,
+        "change_pct": 0.15,
+        "up": true,
+        "double_low": 113.03
       },
       {
         "name": "晶能转债",
-        "price": 99.65,
-        "premium_rt": 13.81,
-        "change_pct": 0.46,
+        "price": 100.82,
+        "premium_rt": 13.94,
+        "change_pct": 1.17,
         "up": true,
-        "double_low": 113.46
+        "double_low": 114.76
       },
       {
         "name": "国泰转债",
-        "price": 110.88,
-        "premium_rt": 3.76,
-        "change_pct": -0.73,
-        "up": false,
-        "double_low": 114.64
+        "price": 110.97,
+        "premium_rt": 4.81,
+        "change_pct": 0.09,
+        "up": true,
+        "double_low": 115.78
       },
       {
         "name": "和邦转债",
-        "price": 104.04,
-        "premium_rt": 11.27,
-        "change_pct": -2.38,
+        "price": 103.83,
+        "premium_rt": 12.25,
+        "change_pct": -0.2,
         "up": false,
-        "double_low": 115.31
+        "double_low": 116.08
       },
       {
         "name": "牧原转债",
-        "price": 109.61,
-        "premium_rt": 9.58,
-        "change_pct": -0.54,
-        "up": false,
-        "double_low": 119.19
+        "price": 109.81,
+        "premium_rt": 10.09,
+        "change_pct": 0.18,
+        "up": true,
+        "double_low": 119.9
       },
       {
         "name": "上银转债",
-        "price": 112.61,
-        "premium_rt": 7.79,
-        "change_pct": 0.01,
-        "up": true,
-        "double_low": 120.4
+        "price": 112.59,
+        "premium_rt": 7.51,
+        "change_pct": -0.02,
+        "up": false,
+        "double_low": 120.1
       },
       {
         "name": "重银转债",
-        "price": 117.56,
-        "premium_rt": 3.13,
-        "change_pct": -0.86,
+        "price": 116.72,
+        "premium_rt": 3.58,
+        "change_pct": -0.71,
         "up": false,
-        "double_low": 120.69
+        "double_low": 120.3
       },
       {
         "name": "常银转债",
-        "price": 122.69,
-        "premium_rt": 0.99,
-        "change_pct": -0.44,
+        "price": 121.61,
+        "premium_rt": 0.75,
+        "change_pct": -0.88,
         "up": false,
-        "double_low": 123.67
+        "double_low": 122.36
       },
       {
         "name": "风语转债",
-        "price": 125.06,
-        "premium_rt": -0.63,
-        "change_pct": -5.86,
+        "price": 123.39,
+        "premium_rt": -0.27,
+        "change_pct": -1.33,
         "up": false,
-        "double_low": 124.43
+        "double_low": 123.12
       },
       {
-        "name": "起帆转债",
-        "price": 124.38,
-        "premium_rt": 1.4,
-        "change_pct": -0.62,
+        "name": "皖天转债",
+        "price": 122.36,
+        "premium_rt": 3.59,
+        "change_pct": -1.38,
         "up": false,
-        "double_low": 125.78
+        "double_low": 125.95
       },
       {
         "name": "绿茵转债",
-        "price": 112.18,
-        "premium_rt": 14.76,
-        "change_pct": -0.23,
-        "up": false,
-        "double_low": 126.94
+        "price": 112.62,
+        "premium_rt": 13.62,
+        "change_pct": 0.39,
+        "up": true,
+        "double_low": 126.25
       },
       {
-        "name": "隆22转债",
-        "price": 112.77,
-        "premium_rt": 14.86,
-        "change_pct": -0.37,
-        "up": false,
-        "double_low": 127.63
+        "name": "起帆转债",
+        "price": 124.67,
+        "premium_rt": 2.26,
+        "change_pct": 0.23,
+        "up": true,
+        "double_low": 126.93
       }
     ],
     "total_count": 15,
-    "up_count": 4,
-    "down_count": 11,
-    "avg_price": 109.9
+    "up_count": 8,
+    "down_count": 7,
+    "avg_price": 110.38
   },
   "logs": [
     {
-      "time": "2026-12-17 02:34:13",
+      "time": "2026-12-17 22:47:17",
       "level": "info",
       "event": "pipeline_bootstrap",
       "detail": "基础链路运行成功，等待接入真实数据源"
     },
     {
-      "time": "2026-12-17 02:34:26",
+      "time": "2026-12-17 22:47:31",
       "level": "error",
       "event": "indices_fetch_failed",
       "detail": "指数获取失败：stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-17 02:34:29",
+      "time": "2026-12-17 22:47:35",
       "level": "warn",
       "event": "rss_failed",
       "detail": "新浪财经 失败：HTTP Error 404: Not Found"
     },
     {
-      "time": "2026-12-17 02:34:30",
+      "time": "2026-12-17 22:47:36",
       "level": "warn",
       "event": "rss_failed",
       "detail": "东方财富快讯 失败：HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-17 02:34:31",
+      "time": "2026-12-17 22:47:37",
       "level": "warn",
       "event": "rss_failed",
       "detail": "财联社电报 失败：HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-17 02:34:37",
+      "time": "2026-12-17 22:47:43",
       "level": "warn",
       "event": "akshare_news_failed",
       "detail": "财联社失败：stock_info_global_cls 已在 1.20.41 更名为 stock_news_global_cls，请改用 ak.stock_news_global_cls；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_news_global_cls\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-17 02:34:37",
+      "time": "2026-12-17 22:47:43",
       "level": "error",
       "event": "news_fetch_failed",
       "detail": "所有新闻源均失败、返回空，或均无原文链接"
     },
     {
-      "time": "2026-12-17 02:34:40",
+      "time": "2026-12-17 22:47:46",
       "level": "info",
       "event": "sectors_fetched",
-      "detail": "同花顺：成功获取 90 个行业板块，上涨 14 / 下跌 76"
+      "detail": "同花顺：成功获取 90 个行业板块，上涨 50 / 下跌 40"
     },
     {
-      "time": "2026-12-17 02:34:56",
+      "time": "2026-12-17 22:48:06",
       "level": "error",
       "event": "breadth_fetch_failed",
       "detail": "市场宽度获取失败：stock_zh_a_spot 已在 1.20.46 更名为 stock_zh_a_spot_sina，请改用 ak.stock_zh_a_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-17 02:35:02",
+      "time": "2026-12-17 22:48:12",
       "level": "error",
       "event": "fx_fetch_failed",
       "detail": "外汇牌价获取失败：currency_boc_safe 已在 1.20.44 更名为 fx_central_parity_safe，请改用 ak.fx_central_parity_safe；参数与返回的列也可能有调整，用 ak.interface_info(\"fx_central_parity_safe\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-17 02:35:20",
+      "time": "2026-12-17 22:48:29",
       "level": "warn",
       "event": "global_em_failed",
       "detail": "东方财富环球股指失败，尝试 Yahoo 兜底：Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "time": "2026-12-17 02:35:20",
+      "time": "2026-12-17 22:48:29",
       "level": "info",
       "event": "global_yahoo_fetched",
       "detail": "成功获取 5 个环球指数（Yahoo）"
     },
     {
-      "time": "2026-12-17 02:35:22",
+      "time": "2026-12-17 22:48:32",
       "level": "info",
       "event": "funds_fetched",
       "detail": "成功获取 10 只基金排行"
     },
     {
-      "time": "2026-12-17 02:35:44",
+      "time": "2026-12-17 22:48:55",
       "level": "warn",
       "event": "turnover_failed",
       "detail": "成交额获取失败：stock_zh_index_daily_em 已在 1.20.44 更名为 index_zh_daily_em，请改用 ak.index_zh_daily_em；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_daily_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-17 02:36:05",
+      "time": "2026-12-17 22:49:30",
       "level": "info",
       "event": "commodities_fetched",
       "detail": "成功获取 12 个商品期货"
     },
     {
-      "time": "2026-12-17 02:36:08",
+      "time": "2026-12-17 22:49:33",
       "level": "info",
       "event": "dragon_tiger_fetched",
       "detail": "龙虎榜 20 只上榜，11 涨 9 跌"
     },
     {
-      "time": "2026-12-17 02:36:21",
+      "time": "2026-12-17 22:49:46",
       "level": "info",
       "event": "treasury_fetched",
       "detail": "国债收益率 6 个期限"
     },
     {
-      "time": "2026-12-17 02:36:28",
+      "time": "2026-12-17 22:49:49",
       "level": "info",
       "event": "csi300_val_fetched",
-      "detail": "沪深300 PE=12.71 (53.3分位) PB=1.34 (16.1分位)"
+      "detail": "沪深300 PE=12.69 (52.9分位) PB=1.34 (16.1分位)"
     },
     {
-      "time": "2026-12-17 02:36:29",
+      "time": "2026-12-17 22:49:51",
       "level": "info",
       "event": "cb_fetched",
-      "detail": "可转债 15 只，均价 109.9"
+      "detail": "可转债 15 只，均价 110.4"
     },
     {
-      "time": "2026-12-17 02:36:29",
+      "time": "2026-12-17 22:49:51",
       "level": "info",
       "event": "commentary_generated",
-      "detail": "生成 3 条盘面简评"
+      "detail": "生成 2 条盘面简评"
     }
   ],
   "commentary": [
@@ -764,12 +764,7 @@ window.__SITE_DATA__ = {
     {
       "label": "资金主线",
       "tone": "neutral",
-      "text": "领涨板块为 能源金属（+1.61%），领跌板块为 旅游及酒店（-4.29%）。当日 90 个行业板块中 14 个上涨、76 个下跌，结构性行情特征明显，资金在板块间快速轮动。"
-    },
-    {
-      "label": "风险提示",
-      "tone": "down",
-      "text": "旅游及酒店 等板块重挫，注意相关持仓风险。"
+      "text": "领涨板块为 消费电子（+2.46%），领跌板块为 光伏设备（-1.30%）。当日 90 个行业板块中 50 个上涨、40 个下跌，结构性行情特征明显，资金在板块间快速轮动。"
     }
   ],
   "history": [
