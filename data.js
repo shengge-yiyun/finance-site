@@ -1,6 +1,6 @@
 window.__SITE_DATA__ = {
-  "updated_at": "2026-12-31 23:54:02",
-  "updated_at_iso": "2026-12-31T23:54:02.779370+08:00",
+  "updated_at": "2027-01-02 00:15:44",
+  "updated_at_iso": "2027-01-02T00:15:44.037861+08:00",
   "timezone": "Asia/Shanghai",
   "status": "degraded",
   "source": "akshare",
@@ -125,23 +125,23 @@ window.__SITE_DATA__ = {
     {
       "market": "美股",
       "name": "纳斯达克",
-      "change_pct": -1.08,
+      "change_pct": -0.96,
       "up": false,
-      "price": 24462.43
+      "price": 24493.17
     },
     {
       "market": "美股",
       "name": "标普500",
-      "change_pct": -0.92,
+      "change_pct": -0.9,
       "up": false,
-      "price": 7264.23
+      "price": 7265.61
     },
     {
       "market": "美股",
       "name": "道琼斯",
-      "change_pct": -0.9,
+      "change_pct": -0.88,
       "up": false,
-      "price": 49510.57
+      "price": 49520.78
     },
     {
       "market": "日股",
@@ -202,18 +202,18 @@ window.__SITE_DATA__ = {
       "nav": 0.891
     },
     {
-      "name": "万家经济新动能混合A",
-      "code": "005311",
-      "change_pct": 9.51,
-      "up": true,
-      "nav": 2.4329
-    },
-    {
       "name": "万家经济新动能混合C",
       "code": "005312",
       "change_pct": 9.51,
       "up": true,
       "nav": 2.3078
+    },
+    {
+      "name": "万家经济新动能混合A",
+      "code": "005311",
+      "change_pct": 9.51,
+      "up": true,
+      "nav": 2.4329
     },
     {
       "name": "华夏软件龙头混合发起式A",
@@ -247,6 +247,12 @@ window.__SITE_DATA__ = {
       "name": "沪铜",
       "price": 98950.0,
       "change_pct": 7.93,
+      "up": true
+    },
+    {
+      "name": "螺纹钢",
+      "price": 2946.0,
+      "change_pct": 0.07,
       "up": true
     },
     {
@@ -322,15 +328,6 @@ window.__SITE_DATA__ = {
         "reason": "上榜4次"
       },
       {
-        "name": "常山北明",
-        "code": "000158",
-        "price": 16.1,
-        "change_pct": 9.97,
-        "up": true,
-        "net_buy": 94940.0,
-        "reason": "上榜10次"
-      },
-      {
         "name": "神州信息",
         "code": "000555",
         "price": 14.14,
@@ -354,8 +351,17 @@ window.__SITE_DATA__ = {
         "price": 0.21,
         "change_pct": -8.7,
         "up": false,
-        "net_buy": 65113.0,
-        "reason": "上榜25次"
+        "net_buy": 65243.0,
+        "reason": "上榜23次"
+      },
+      {
+        "name": "常山北明",
+        "code": "000158",
+        "price": 16.1,
+        "change_pct": 9.97,
+        "up": true,
+        "net_buy": 63052.8,
+        "reason": "上榜9次"
       },
       {
         "name": "天融信",
@@ -374,24 +380,6 @@ window.__SITE_DATA__ = {
         "up": true,
         "net_buy": 57909.0,
         "reason": "上榜6次"
-      },
-      {
-        "name": "东信和平",
-        "code": "002017",
-        "price": 20.88,
-        "change_pct": 10.01,
-        "up": true,
-        "net_buy": 56697.4,
-        "reason": "上榜9次"
-      },
-      {
-        "name": "海洋王",
-        "code": "002724",
-        "price": 13.86,
-        "change_pct": 10.0,
-        "up": true,
-        "net_buy": 56634.4,
-        "reason": "上榜5次"
       },
       {
         "name": "秦川机床",
@@ -466,13 +454,31 @@ window.__SITE_DATA__ = {
         "reason": "上榜2次"
       },
       {
-        "name": "九安医疗",
-        "code": "002432",
-        "price": 62.19,
-        "change_pct": -10.0,
+        "name": "洛阳钼业",
+        "code": "603993",
+        "price": 13.38,
+        "change_pct": 10.03,
+        "up": true,
+        "net_buy": 29522.6,
+        "reason": "上榜1次"
+      },
+      {
+        "name": "二六三",
+        "code": "002467",
+        "price": 6.11,
+        "change_pct": -1.29,
         "up": false,
-        "net_buy": 29569.2,
-        "reason": "上榜5次"
+        "net_buy": 27836.0,
+        "reason": "上榜16次"
+      },
+      {
+        "name": "惠城环保",
+        "code": "300779",
+        "price": 32.39,
+        "change_pct": 20.01,
+        "up": true,
+        "net_buy": 25796.6,
+        "reason": "上榜3次"
       }
     ],
     "total": 20,
@@ -488,7 +494,7 @@ window.__SITE_DATA__ = {
       "10Y": 1.6123,
       "30Y": 2.0595
     },
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "curve_inverted": false,
     "spread_10y_2y": null
   },
@@ -629,115 +635,115 @@ window.__SITE_DATA__ = {
   },
   "logs": [
     {
-      "time": "2026-12-31 23:54:02",
+      "time": "2027-01-02 00:15:44",
       "level": "info",
       "event": "pipeline_bootstrap",
       "detail": "基础链路运行成功，等待接入真实数据源"
     },
     {
-      "time": "2026-12-31 23:54:16",
+      "time": "2027-01-02 00:15:58",
       "level": "error",
       "event": "indices_fetch_failed",
       "detail": "指数获取失败：stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-31 23:54:19",
+      "time": "2027-01-02 00:16:02",
       "level": "warn",
       "event": "rss_failed",
       "detail": "新浪财经 失败：HTTP Error 404: Not Found"
     },
     {
-      "time": "2026-12-31 23:54:20",
+      "time": "2027-01-02 00:16:04",
       "level": "warn",
       "event": "rss_failed",
       "detail": "东方财富快讯 失败：HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-31 23:54:21",
+      "time": "2027-01-02 00:16:05",
       "level": "warn",
       "event": "rss_failed",
       "detail": "财联社电报 失败：HTTP Error 403: Forbidden"
     },
     {
-      "time": "2026-12-31 23:54:27",
+      "time": "2027-01-02 00:16:11",
       "level": "warn",
       "event": "akshare_news_failed",
       "detail": "财联社失败：stock_info_global_cls 已在 1.20.41 更名为 stock_news_global_cls，请改用 ak.stock_news_global_cls；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_news_global_cls\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-31 23:54:27",
+      "time": "2027-01-02 00:16:11",
       "level": "error",
       "event": "news_fetch_failed",
       "detail": "所有新闻源均失败、返回空，或均无原文链接"
     },
     {
-      "time": "2026-12-31 23:54:30",
+      "time": "2027-01-02 00:16:12",
       "level": "info",
       "event": "sectors_fetched",
       "detail": "同花顺：成功获取 90 个行业板块，上涨 86 / 下跌 4"
     },
     {
-      "time": "2026-12-31 23:54:47",
+      "time": "2027-01-02 00:16:34",
       "level": "error",
       "event": "breadth_fetch_failed",
       "detail": "市场宽度获取失败：stock_zh_a_spot 已在 1.20.46 更名为 stock_zh_a_spot_sina，请改用 ak.stock_zh_a_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-31 23:54:53",
+      "time": "2027-01-02 00:16:40",
       "level": "error",
       "event": "fx_fetch_failed",
       "detail": "外汇牌价获取失败：currency_boc_safe 已在 1.20.44 更名为 fx_central_parity_safe，请改用 ak.fx_central_parity_safe；参数与返回的列也可能有调整，用 ak.interface_info(\"fx_central_parity_safe\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-31 23:54:55",
+      "time": "2027-01-02 00:16:42",
       "level": "info",
       "event": "global_fetched",
       "detail": "成功获取 5 个环球指数（东方财富）"
     },
     {
-      "time": "2026-12-31 23:55:03",
+      "time": "2027-01-02 00:16:44",
       "level": "info",
       "event": "funds_fetched",
       "detail": "成功获取 10 只基金排行"
     },
     {
-      "time": "2026-12-31 23:55:29",
+      "time": "2027-01-02 00:17:08",
       "level": "warn",
       "event": "turnover_failed",
       "detail": "成交额获取失败：stock_zh_index_daily_em 已在 1.20.44 更名为 index_zh_daily_em，请改用 ak.index_zh_daily_em；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_daily_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     },
     {
-      "time": "2026-12-31 23:57:02",
+      "time": "2027-01-02 00:17:30",
       "level": "info",
       "event": "commodities_fetched",
-      "detail": "成功获取 11 个商品期货"
+      "detail": "成功获取 12 个商品期货"
     },
     {
-      "time": "2026-12-31 23:57:04",
+      "time": "2027-01-02 00:17:32",
       "level": "info",
       "event": "dragon_tiger_fetched",
       "detail": "龙虎榜 20 只上榜，15 涨 5 跌"
     },
     {
-      "time": "2026-12-31 23:57:17",
+      "time": "2027-01-02 00:17:46",
       "level": "info",
       "event": "treasury_fetched",
       "detail": "国债收益率 6 个期限"
     },
     {
-      "time": "2026-12-31 23:57:21",
+      "time": "2027-01-02 00:17:50",
       "level": "info",
       "event": "csi300_val_fetched",
       "detail": "沪深300 PE=12.93 (57.1分位) PB=1.36 (18.8分位)"
     },
     {
-      "time": "2026-12-31 23:57:22",
+      "time": "2027-01-02 00:17:51",
       "level": "info",
       "event": "cb_fetched",
       "detail": "可转债 15 只，均价 112.8"
     },
     {
-      "time": "2026-12-31 23:57:22",
+      "time": "2027-01-02 00:17:51",
       "level": "info",
       "event": "commentary_generated",
       "detail": "生成 2 条盘面简评"
@@ -756,14 +762,6 @@ window.__SITE_DATA__ = {
     }
   ],
   "history": [
-    {
-      "date": "2026-08-10",
-      "status": "degraded",
-      "sh_pct": null,
-      "sz_pct": null,
-      "cyb_pct": null,
-      "sh_price": null
-    },
     {
       "date": "2026-08-11",
       "status": "ok",
@@ -1475,10 +1473,18 @@ window.__SITE_DATA__ = {
       "sz_pct": null,
       "cyb_pct": null,
       "sh_price": null
+    },
+    {
+      "date": "2027-01-02",
+      "status": "degraded",
+      "sh_pct": null,
+      "sz_pct": null,
+      "cyb_pct": null,
+      "sh_price": null
     }
   ],
   "run_stats": {
-    "streak": 3,
+    "streak": 0,
     "total_days": 90
   }
 };

@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-08-10",
-    "status": "degraded",
-    "sh_pct": null,
-    "sz_pct": null,
-    "cyb_pct": null,
-    "sh_price": null
-  },
-  {
     "date": "2026-08-11",
     "status": "ok",
     "sh_pct": -0.82,
@@ -713,6 +705,14 @@
   },
   {
     "date": "2026-12-31",
+    "status": "degraded",
+    "sh_pct": null,
+    "sz_pct": null,
+    "cyb_pct": null,
+    "sh_price": null
+  },
+  {
+    "date": "2027-01-02",
     "status": "degraded",
     "sh_pct": null,
     "sz_pct": null,
